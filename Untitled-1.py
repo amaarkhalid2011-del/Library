@@ -16,6 +16,8 @@ while True:
         if b == 1:
             newbook = input("Title of new book: ")
             allbooks.append(newbook)
+            if newbook in allbooks:
+                print("This book is already in there.")
         if b == 2:
             removebook = input("Title of book to remove: ")
             allbooks.remove(removebook)
@@ -25,7 +27,6 @@ while True:
         print(borrowedbooks)
         print("""1. Borrow a book
 2. Return a book""")
-        c = int(input("Title of the book: "))
         c = int(input("What do you want to do: "))
         if c == 1:
             borrow = input("Title of the book: ")
